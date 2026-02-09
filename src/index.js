@@ -16,7 +16,7 @@ const startSever = async () => {
     });
 
     app.listen(process.env.PORT || 8000, () => {
-      console.log(`Server is running on ${process.env.PORT}`);
+      console.log(`Server is running on PORT ${process.env.PORT}`);
     });
   } catch (error) {
     console.log("DB connection failed", error);
